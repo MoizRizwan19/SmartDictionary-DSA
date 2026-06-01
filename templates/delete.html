@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Delete Word</title>
+
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h2>📘 Smart Dictionary</h2>
+
+        <a href="/">🏠 Dashboard</a>
+
+        <a href="/search-page">🔍 Search</a>
+
+        <a href="/add-page">➕ Add Word</a>
+
+        <a href="/delete-page">🗑 Delete</a>
+
+        <a href="/suggest-page">💡 Suggestions</a>
+
+        <a href="/history">📜 History</a>
+
+        <a href="/logout">🚪 Logout</a>
+
+    </div>
+
+    <div class="main-content">
+
+        <div class="card-box">
+
+            <h1>🗑 Delete Word</h1>
+
+            <form action="/delete" method="POST">
+
+                <input
+                type="text"
+                name="word"
+                placeholder="Enter word"
+                required>
+
+                <button type="submit">
+                    Delete
+                </button>
+
+            </form>
+
+            {% if result %}
+
+            <div class="result-box">
+
+                {{ result }}
+
+            </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

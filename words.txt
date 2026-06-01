@@ -1,0 +1,6 @@
+potato:vegetable
+iphone:AppleCompany
+apple:Fruit
+apply:Practical
+phone:device
+samsung:phone

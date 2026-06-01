@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>All Words</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h2>📘 Smart Dictionary</h2>
+
+        <a href="/">🏠 Dashboard</a>
+
+        <a href="/search-page">🔍 Search</a>
+
+        <a href="/add-page">➕ Add Word</a>
+
+        <a href="/delete-page">🗑 Delete</a>
+
+        <a href="/suggest-page">💡 Suggestions</a>
+
+        <a href="/all-words">📚 All Words</a>
+
+        <a href="/history">📜 History</a>
+
+        <a href="/logout">🚪 Logout</a>
+
+    </div>
+
+    <div class="main-content">
+
+        <div class="card-box">
+
+            <h1>📚 All Dictionary Words</h1>
+
+            {% for word in words %}
+
+            <div class="word-item">
+
+                {{ word }}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

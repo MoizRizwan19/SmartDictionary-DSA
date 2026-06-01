@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>History</title>
+
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <div class="sidebar">
+
+        <h2>📘 Smart Dictionary</h2>
+
+        <a href="/">🏠 Dashboard</a>
+
+        <a href="/search-page">🔍 Search</a>
+
+        <a href="/add-page">➕ Add Word</a>
+
+        <a href="/delete-page">🗑 Delete</a>
+
+        <a href="/suggest-page">💡 Suggestions</a>
+
+        <a href="/history">📜 History</a>
+
+        <a href="/logout">🚪 Logout</a>
+
+    </div>
+
+    <div class="main-content">
+
+        <div class="card-box">
+
+            <h1>📜 Search History</h1>
+
+            {% for word in history %}
+
+            <div class="result-box">
+
+                {{ word }}
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

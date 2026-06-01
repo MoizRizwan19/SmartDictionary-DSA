@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Signup - Smart Dictionary</title>
+
+    <!-- GOOGLE FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- CSS -->
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<!-- BACKGROUND EFFECTS -->
+<div class="background-glow"></div>
+
+<div class="background-glow-2"></div>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <div class="auth-header">
+
+            <h1>🚀 Create Account</h1>
+
+            <p>
+                Join Smart Dictionary Today
+            </p>
+
+        </div>
+
+        <form method="POST">
+
+            <div class="input-group">
+
+                <label>Username</label>
+
+                <input
+                type="text"
+                name="username"
+                placeholder="Choose Username"
+                required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Password</label>
+
+                <input
+                type="password"
+                name="password"
+                placeholder="Choose Password"
+                required>
+
+            </div>
+
+            <button type="submit" class="auth-btn">
+                Sign Up
+            </button>
+
+        </form>
+
+        <div class="auth-footer">
+
+            <p>
+                Already have an account?
+            </p>
+
+            <a href="/login">
+                Back to Login
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

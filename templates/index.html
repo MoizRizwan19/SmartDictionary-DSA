@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard</title>
+
+    <link
+    rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div>
+
+            <h2 class="logo">
+                📘 Smart Dictionary
+            </h2>
+
+            <p class="sidebar-user">
+                {{ username }}
+            </p>
+
+        </div>
+
+        <div class="nav-links">
+
+            <a href="/">🏠 Dashboard</a>
+
+            <a href="/search-page">🔍 Search</a>
+
+            <a href="/add-page">➕ Add Word</a>
+
+            <a href="/delete-page">🗑 Delete</a>
+
+            <a href="/suggest-page">💡 Suggestions</a>
+
+            <a href="/history">📜 History</a>
+            <a href="/all-words">📚 All Words</a>
+
+        </div>
+
+        <a href="/logout" class="logout-link">
+            🚪 Logout
+        </a>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="main-content">
+
+        <!-- TOPBAR -->
+
+        <div class="topbar">
+
+            <div>
+
+                <h1>
+                    Welcome Back 👋
+                </h1>
+
+                <p>
+                    Smart Dictionary Management Dashboard
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- CARDS -->
+
+        <div class="cards">
+
+            <div class="dashboard-card">
+
+                <h3>Total Words</h3>
+
+                <p>{{ total }}</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h3>Data Structure</h3>
+
+                <p>Trie</p>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h3>Backend</h3>
+
+                <p>C++ + Flask</p>
+
+            </div>
+
+        </div>
+
+        <!-- HERO SECTION -->
+
+        <div class="hero-box">
+
+            <div>
+
+                <h2>
+                    🚀 Smart Dictionary Project
+                </h2>
+
+                <p>
+                    Modern DSA project using Trie Data Structure with Flask Web Interface.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
